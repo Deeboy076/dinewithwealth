@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#080706">
+    <meta name="description" content="Explore the DineWithWealth Kitchen menu: rice, pasta, soups, swallows, food boxes, party trays and catering in Osogbo.">
+    <title>Our Menu | DineWithWealth Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="topbar"><span><i class="topbar-icon">✦</i> Freshly prepared with love &amp; care</span><span class="topbar-center">Proudly serving Osogbo, Osun State</span><a href="tel:+2348148183253"><i class="topbar-icon">☎</i> +234 814 818 3253</a></div>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="DineWithWealth Kitchen home"><span class="brand-mark" aria-hidden="true">♨</span><span class="brand-copy"><strong>DineWith<span>Wealth</span></strong><small>Kitchen</small></span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+            <a class="nav-link" href="index.html">Home</a><a class="nav-link active" aria-current="page" href="menu.html">Menu</a><a class="nav-link" href="about.html">About Us</a><a class="nav-link" href="contact.html">Contact</a>
+            <button class="nav-cart cart-trigger" type="button" aria-label="Open cart, 0 items" aria-controls="cartDrawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.4L21 8H6"></path><circle cx="10" cy="20" r="1.25"></circle><circle cx="18" cy="20" r="1.25"></circle></svg><span class="cart-count" data-cart-count aria-live="polite">0</span></button>
+            <a class="nav-order" href="https://wa.me/2348148183253?text=Hello%20DineWithWealth%20Kitchen%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+    <main>
+        <section class="page-hero menu-page-hero">
+            <div class="page-hero-copy"><span class="script-label">Good food, made with care</span><h1>Our <em>Menu</em></h1><p>From smoky rice and flavourful pasta to homestyle soups, generous platters and catering—there's something for every table.</p><a class="btn btn-gold" href="#menu-list">Explore the menu <span aria-hidden="true">↓</span></a></div>
+        </section>
+        <section class="section menu-page-section" id="menu-list">
+            <div class="section-heading"><span class="script-label">Fresh from our kitchen</span><h2>Find your next favourite</h2><p>Prices and portions vary. Message us for today's menu, pricing and availability.</p></div>
+            <div class="menu-filters" role="group" aria-label="Filter menu categories">
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" type="button" data-filter="rice" aria-pressed="false">Rice &amp; Pasta</button>
+                <button class="filter-btn" type="button" data-filter="soups" aria-pressed="false">Soups &amp; Swallows</button>
+                <button class="filter-btn" type="button" data-filter="specials" aria-pressed="false">Specials &amp; Food Boxes</button>
+                <button class="filter-btn" type="button" data-filter="catering" aria-pressed="false">Catering</button>
+            </div>
+            <div class="menu-category-grid menu-page-grid">
+                <article class="menu-category menu-list-category" data-category="rice">
+                    <span class="menu-category-icon" aria-hidden="true">♨</span><h2>Rice &amp; Pasta</h2><p class="category-intro">Hearty, flavour-packed favourites, freshly prepared.</p>
+                    <ul class="menu-item-list">
+                        <li><span>Smoky Jollof Rice</span><button class="menu-add" type="button" data-add-to-cart="Smoky Jollof Rice">Add to cart <span>＋</span></button></li>
+                        <li><span>Fried Rice</span><button class="menu-add" type="button" data-add-to-cart="Fried Rice">Add to cart <span>＋</span></button></li>
+                        <li><span>Native Rice</span><button class="menu-add" type="button" data-add-to-cart="Native Rice">Add to cart <span>＋</span></button></li>
+                        <li><span>Ofada Rice</span><button class="menu-add" type="button" data-add-to-cart="Ofada Rice">Add to cart <span>＋</span></button></li>
+                        <li><span>Seafood Special Fried Rice</span><button class="menu-add" type="button" data-add-to-cart="Seafood Special Fried Rice">Add to cart <span>＋</span></button></li>
+                        <li><span>Asun Jollof Rice</span><button class="menu-add" type="button" data-add-to-cart="Asun Jollof Rice">Add to cart <span>＋</span></button></li>
+                        <li><span>Stir-Fried Spaghetti</span><button class="menu-add" type="button" data-add-to-cart="Stir-Fried Spaghetti">Add to cart <span>＋</span></button></li>
+                        <li><span>Native Spaghetti</span><button class="menu-add" type="button" data-add-to-cart="Native Spaghetti">Add to cart <span>＋</span></button></li>
+                    </ul>
+                    <a class="menu-enquiry" href="#" data-menu-enquiry="Rice and pasta menu">Ask about rice &amp; pasta <span>↗</span></a>
+                </article>
+                <article class="menu-category menu-list-category" data-category="soups">
+                    <span class="menu-category-icon" aria-hidden="true">♨</span><h2>Soups &amp; Swallows</h2><p class="category-intro">Soul-warming Nigerian favourites for a satisfying meal.</p>
+                    <ul class="menu-item-list">
+                        <li><span>Egusi Soup</span><button class="menu-add" type="button" data-add-to-cart="Egusi Soup">Add to cart <span>＋</span></button></li>
+                        <li><span>Black Soup</span><button class="menu-add" type="button" data-add-to-cart="Black Soup">Add to cart <span>＋</span></button></li>
+                        <li><span>Ogbono Soup</span><button class="menu-add" type="button" data-add-to-cart="Ogbono Soup">Add to cart <span>＋</span></button></li>
+                        <li><span>Banga Soup</span><button class="menu-add" type="button" data-add-to-cart="Banga Soup">Add to cart <span>＋</span></button></li>
+                        <li><span>Efo Riro</span><button class="menu-add" type="button" data-add-to-cart="Efo Riro">Add to cart <span>＋</span></button></li>
+                        <li><span>Seafood Okro</span><button class="menu-add" type="button" data-add-to-cart="Seafood Okro">Add to cart <span>＋</span></button></li>
+                        <li><span>Pounded Yam</span><button class="menu-add" type="button" data-add-to-cart="Pounded Yam">Add to cart <span>＋</span></button></li>
+                        <li><span>More local favourites</span><a href="#" data-menu-enquiry="Soups and swallows menu">Ask us <span>↗</span></a></li>
+                    </ul>
+                    <a class="menu-enquiry" href="#" data-menu-enquiry="Soups and swallows menu">Ask about soups &amp; swallows <span>↗</span></a>
+                </article>
+                <article class="menu-category menu-list-category" data-category="specials">
+                    <span class="menu-category-icon" aria-hidden="true">✦</span><h2>Specials &amp; Food Boxes</h2><p class="category-intro">Made for sharing, celebrations, busy days and special weekends.</p>
+                    <ul class="menu-item-list">
+                        <li><span>Food Boxes</span><button class="menu-add" type="button" data-add-to-cart="Food Boxes">Add to cart <span>＋</span></button></li>
+                        <li><span>Food Trays</span><button class="menu-add" type="button" data-add-to-cart="Food Trays">Add to cart <span>＋</span></button></li>
+                        <li><span>Food Platters</span><button class="menu-add" type="button" data-add-to-cart="Food Platters">Add to cart <span>＋</span></button></li>
+                        <li><span>Weekend Specials</span><button class="menu-add" type="button" data-add-to-cart="Weekend Specials">Add to cart <span>＋</span></button></li>
+                        <li><span>Party Trays</span><button class="menu-add" type="button" data-add-to-cart="Party Trays">Add to cart <span>＋</span></button></li>
+                        <li><span>Bulk Meals</span><button class="menu-add" type="button" data-add-to-cart="Bulk Meals">Add to cart <span>＋</span></button></li>
+                        <li><span>Seafood Boils Platters</span><button class="menu-add" type="button" data-add-to-cart="Seafood Boils Platters">Add to cart <span>＋</span></button></li>
+                    </ul>
+                    <a class="menu-enquiry" href="#" data-menu-enquiry="Specials, food boxes, food trays and platters">Ask about specials <span>↗</span></a>
+                </article>
+                <article class="menu-category menu-list-category catering-category" data-category="catering">
+                    <span class="menu-category-icon" aria-hidden="true">✧</span><h2>Catering Services</h2><p class="category-intro">A treat of paradise for your next gathering.</p>
+                    <p>Contact us for quotations for catering, bulk orders and customised platters. Tell us about your event and we'll help you plan a delicious spread.</p>
+                    <a class="menu-enquiry" href="#" data-menu-enquiry="a catering quotation, bulk order, or customised platter">Request a catering quotation <span>↗</span></a>
+                </article>
+            </div>
+        </section>
+        <section class="menu-callout"><span class="script-label">Have something in mind?</span><h2>Let's make it delicious.</h2><p>Ask us about custom portions, party orders and today's availability.</p><a class="btn btn-gold" href="https://wa.me/2348148183253?text=Hello%20DineWithWealth%20Kitchen%2C%20I%27d%20like%20to%20ask%20about%20your%20menu." target="_blank" rel="noopener">Chat with our kitchen <span aria-hidden="true">↗</span></a></section>
+    </main>
+    <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">♨</span><span class="brand-copy"><strong>DineWith<span>Wealth</span></strong><small>A Treat of Paradise</small></span></a><p>Freshly prepared meals, made with love, quality and care in Osogbo.</p></div><div class="footer-links"><h2>Explore</h2><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a><a href="contact.html">Contact</a></div><div class="footer-contact"><h2>Say hello</h2><a href="tel:+2348148183253">+234 814 818 3253</a><a class="instagram-link" href="https://instagram.com/dinewith_wealth" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="instagram-dot" cx="17.5" cy="6.5" r="1"></circle></svg><span>@Dinewith_Wealth</span></a><span>Osogbo, Osun State, Nigeria</span></div></div><div class="footer-bottom"><span>© <span data-year></span> DineWithWealth Kitchen. All rights reserved.</span><a href="https://wa.me/2348148183253" target="_blank" rel="noopener">Order on WhatsApp ↗</a></div></footer>
+    <dialog class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle">
+        <div class="cart-header"><div><span class="script-label">Your selection</span><h2 id="cartTitle">Your cart</h2></div><button class="cart-close" type="button" data-cart-close aria-label="Close cart">×</button></div>
+        <div class="cart-items" data-cart-items><p class="cart-empty">Your cart is empty. Add a favourite from our menu to get started.</p></div>
+        <div class="cart-summary"><div class="cart-total-row"><span>Meal &amp; delivery total</span><strong>Confirmed on WhatsApp</strong></div><p class="cart-price-note">The kitchen will confirm item prices, availability and your delivery fee on WhatsApp before payment.</p>
+            <form class="checkout-form" data-checkout-form><label for="customerName">Your name</label><input id="customerName" name="name" autocomplete="name" required><label for="customerPhone">Phone number</label><input id="customerPhone" name="phone" type="tel" autocomplete="tel" required><label for="deliveryAddress">Delivery address</label><textarea id="deliveryAddress" name="address" rows="2" autocomplete="street-address" required></textarea><p class="cart-status" data-cart-status role="status"></p><button class="checkout-button" type="submit" disabled data-checkout-button>Continue to WhatsApp <span aria-hidden="true">↗</span></button></form>
+        </div>
+    </dialog>
+</body>
+</html>
